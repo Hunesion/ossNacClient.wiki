@@ -12,6 +12,7 @@ sudo apt install libssl-dev
 ```
 
 TMAX OS HE버전에서 실행할 경우 아래의 의존성 패키지를 추가 설치하여 주십시오.
+
 추가 의존성 패키지는 [여기](https://github.com/HuneOpenUp/ossFileTransferClient/tree/master/dependency/tmax)에서 다운로드 할 수 있습니다.
 
 ```bash
@@ -46,10 +47,13 @@ make -j 4
 
 ## ** 설치 ** ##
 make install은 준비중에 있습니다.
+
 클라이언트의 각각의 설치 위치는 다음과 같습니다.
 
+```
 실행파일
 /usr/bin/nacclient
 설정 및 리소스
 /etc/ionenac/client.ini
 /etc/ionenac/string_resource.ini
+```
