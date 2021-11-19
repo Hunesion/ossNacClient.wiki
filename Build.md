@@ -1,6 +1,6 @@
 # **시작하기**
 
-ossNacClient는 개방형OS 3사(구름OS, 하모니카OS, TMAXOS)를 지원합니다.
+ossNacClient는 개방형OS 3사(구름OS, 하모니카OS, TMAX21OS)를 지원합니다.
 
 ## **개발 패키지**
 
