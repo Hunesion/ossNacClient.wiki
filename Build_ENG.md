@@ -13,7 +13,7 @@ sudo apt install libwebkit2gtk-4.0-dev
 sudo apt install libssl-dev
 ```
 
-**TMAX OS**
+**TMAX OS**\
 ossNacClient officially supports TMAX21 OS.
 
 When running on TMAX OS HE version, please install the following dependency packages additionally.\
