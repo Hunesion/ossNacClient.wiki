@@ -45,7 +45,7 @@ cmake..
 make -j 4
 ```
 
-## ** Installation ** ##
+## **Installation** ##
 make install is in preparation.
 
 Each installation location of the client is as follows.
