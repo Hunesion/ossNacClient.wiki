@@ -20,7 +20,7 @@ cd dependency/tmax
 sudo dpkg -i *.deb
 ```
 
-## **build** ##
+## **Build** ##
 ```bash
 git clone https://github.com/HuneOpenUp/ossNacClient.git
 
@@ -45,7 +45,7 @@ cmake..
 make -j 4
 ```
 
-## ** installation ** ##
+## ** Installation ** ##
 make install is in preparation.
 
 Each installation location of the client is as follows.
