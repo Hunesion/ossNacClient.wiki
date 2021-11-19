@@ -13,7 +13,7 @@ sudo apt install libssl-dev
 
 When running on TMAX OS HE version, please install the following dependency packages additionally.
 
-Additional dependency packages can be downloaded from [here] (https://github.com/HuneOpenUp/ossFileTransferClient/tree/master/dependency/tmax).
+Additional dependency packages can be downloaded from [here](https://github.com/HuneOpenUp/ossFileTransferClient/tree/master/dependency/tmax).
 
 ```bash
 cd dependency/tmax
