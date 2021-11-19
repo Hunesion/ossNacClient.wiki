@@ -12,6 +12,7 @@ sudo apt install libssl-dev
 ```
 
 TMAX OS HE버전에서 실행할 경우 아래의 의존성 패키지를 추가 설치하여 주십시오.
+(TMAX OS HE버전은 공식적으로 2021년 12월 지원 종료됩니다.)
 
 추가 의존성 패키지는 [여기](https://github.com/HuneOpenUp/ossFileTransferClient/tree/master/dependency/tmax)에서 다운로드 할 수 있습니다.
 
@@ -46,9 +47,10 @@ make -j 4
 ```
 
 ## **설치** ##
-make install은 준비중에 있습니다.
+make install을 통한 설치는 준비중에 있습니다.
 
-클라이언트의 각각의 설치 위치는 다음과 같습니다.
+클라이언트를 설치하기 위한 수동 가이드입니다.
+각각의 파일 위치는 다음과 같습니다.
 
 ```
 실행파일
